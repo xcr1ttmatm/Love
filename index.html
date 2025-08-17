@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 5th Anniversary!</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to right, #ff6ec7, #ff3385, #5a2a7a);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            color: white;
+            background-size: 400% 400%;
+            animation: gradientAnimation 5s ease infinite;
+        }
+
+        .greeting-container {
+            background: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            max-width: 500px;
+            text-align: center;
+            color: #5a2a7a;
+        }
+
+        .title {
+            font-size: 2.5rem;
+            color: #ff6ec7;
+            animation: bounce 1.5s infinite alternate;
+        }
+
+        .message {
+            font-size: 1.2rem;
+            margin-top: 20px;
+            line-height: 1.6;
+        }
+
+        .heart {
+            color: #ff0000;
+            font-size: 2rem;
+            animation: heartbeat 1.5s infinite alternate;
+        }
+
+        @keyframes bounce {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-10px); }
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.2); }
+        }
+
+        @keyframes gradientAnimation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #ff6ec7;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            transition: background-color 0.3s;
+        }
+
+        .button:hover {
+            background-color: #ff3385;
+        }
+
+        .extra-message {
+            margin-top: 30px;
+            font-size: 1.4rem;
+            color: #000805; /* New color for the hidden message */
+            font-weight: bold;
+            display: none; /* Hide initially */
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .greeting-container {
+                padding: 20px;
+                max-width: 90%;
+            }
+
+            .title {
+                font-size: 2rem;
+            }
+
+            .message {
+                font-size: 1rem;
+            }
+
+            .button {
+                font-size: 1rem;
+                padding: 8px 16px;
+            }
+
+            .extra-message {
+                font-size: 1.2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .greeting-container {
+                padding: 15px;
+                max-width: 95%;
+            }
+
+            .title {
+                font-size: 1.8rem;
+            }
+
+            .message {
+                font-size: 0.9rem;
+            }
+
+            .button {
+                font-size: 0.9rem;
+                padding: 8px 14px;
+            }
+
+            .extra-message {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="greeting-container">
+        <h1 class="title">Happy 5th Anniversary, Amore Mio! 🎉</h1>
+        <p class="message">Five years of love, laughter, and unforgettable memories. <span class="heart">❤️</span></p>
+        <button class="button" onclick="toggleMessage()">Show/Hide Anniversary Magic!</button>
+        
+        <!-- Hidden message that will be displayed after clicking the button -->
+        <p id="extra-message" class="extra-message">Haloo baby haha. Sensya kana baby ah, 
+            di natin ma icelebrate ang anniv natin na magkasama, sorry by ah wala din akong gift, 
+            walang wala pa, bawi lang ako sayo sa susunod by pag pumaldo na tayong dalawa.
+            Anyways, thank you sa unconditional love by, thank you tali tu always para kumigo, thank you na supporta,
+            thank you sa pag alaga, salamat sa limang taong pagmamahal by. Patawad mahal sa aking mga kasalanan,
+            sa aking mga pagkukulang, patawad kong di ko nagagawa mga napangako ko, patawad kung nasasaktan kita.
+            Sorry gayod ma. Focus ka lang sa pag-aaral mo by, andito lang ako sa tabi mo sumusupporta.
+            Wag kang susuko Mahal ket gaano na kahirap, malalagpasan mo yan, manalangin ka lang by.
+            Andito lang ako mahal hanggang dulo, wag kang bibitaw ah? Kasama moko sa lahat ng laban ng buhay!
+            I love you so much by! Happy 5th Anniversary by! 🌹💖
+        </p>
+    </div>
+
+    <script>
+        function toggleMessage() {
+            // Find the extra message
+            const message = document.getElementById('extra-message');
+            
+            // Toggle the display between 'none' and 'block'
+            if (message.style.display === 'none' || message.style.display === '') {
+                message.style.display = 'block';  // Show the message
+            } else {
+                message.style.display = 'none';   // Hide the message
+            }
+        }
+    </script>
+
+</body>
+</html>
